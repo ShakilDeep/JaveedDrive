@@ -1,0 +1,5 @@
+{
+  "name": "Javeed Drive",
+  "description": "An online storage drive application inspired by Google Drive, featuring file management and smart summarization/description generation powered by the Gemini API.",
+  "requestFramePermissions": []
+}
